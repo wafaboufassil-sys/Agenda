@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Amiri", serif;
+  --font-sans: 'IBM Plex Sans Arabic', sans-serif;
+  --color-gold: #c5a059;
+  --color-gold-muted: rgba(197, 160, 89, 0.2);
+  --color-dark-bg: #050505;
+  --color-card-bg: #0c0c0c;
+  --color-border: #1a1a1a;
+}
+
+:root {
+  --background: #050505;
+  --foreground: #e0e0e0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-serif);
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-sans-arabic {
+  font-family: var(--font-sans);
+}
